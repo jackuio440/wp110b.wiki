@@ -1,1 +1,1 @@
-*mark down(https://github.com/jackuio440/wp110b/wiki/markdown)
+([markdown](https://github.com/jackuio440/wp110b/wiki/markdown))
