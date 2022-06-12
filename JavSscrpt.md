@@ -3,4 +3,4 @@ JavaScript（通常縮寫為JS）是一種進階的、直譯的程式語言。Ja
 
 JavaScript與Java在名字或語法上都有很多相似性，但這兩門程式語言從設計之初就有很大的不同，JavaScript的語言設計主要受到了Self（一種原型程式設計語言）和Scheme（一門函式語言程式設計語言）的影響。在語法結構上它又與C語言有很多相似（例如if條件語句、switch語句、while迴圈、do-while迴圈等）。
 ## 範例CODE
-[JavaScript]
+[JavaScript](https://github.com/jackuio440/wp110b/blob/master/homework/js/9.js)
